@@ -14,7 +14,7 @@ In my free time I like to tinker with tech and build things I’ll use myself.
 - [Our wedding site](https://github.com/asankov/vasilena-anton-s-wedding-site) brings together the schedule, directions, and RSVPs for my wedding with Vasilena. Guests can even choose their meal when they reply.
 - [My invoicing system](https://github.com/asankov/invoice-ease) is the app I built to create and manage invoices. 
 - [Goodbricks](https://github.com/asankov/goodbricks) is how I keep track of my LEGO sets. I can look up a set, put it on my wishlist, and track the build from start to finish.
-- [The Positronic Notebook](https://github.com/asankov/positronic-notebook) is a reading journal for Isaac Asimov’s 37 robot short stories, with a page for notes, favorite lines, and questions about each story.
+- [The Positronic Notebook](https://github.com/asankov/positronic-notebook) is a reading journal for Isaac Asimov’s robot stories.
 
 ## 🎙️ Talks
 
@@ -36,7 +36,7 @@ How we built an AI agent to fix vulnerabilities in container images.
 
 Why did Go take twelve years to add generics, and what happens when the compiler encounters a generic function?
 
-[![GitHub repository for The Inner Workings of Go Generics](https://img.shields.io/badge/GitHub-24292f.svg?logo=github&logoColor=white)](https://github.com/asankov/go-generics) [![YouTube recording of The Inner Workings of Go Generics](https://img.shields.io/badge/YouTube%20%C2%B7%20Vilnius-cc0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/live/oJ86gojyZiU?t=2110)[![YouTube recording of The Inner Workings of Go Generics](https://img.shields.io/badge/YouTube%20%C2%B7%20FOSDEM-cc0000.svg?logo=youtube&logoColor=white)](https://ftp.fau.de/fosdem/2025/ud2120/fosdem-2025-5329-the-inner-workings-of-go-generics.av1.webm)
+[![GitHub repository for The Inner Workings of Go Generics](https://img.shields.io/badge/GitHub-24292f.svg?logo=github&logoColor=white)](https://github.com/asankov/go-generics) [![YouTube recording of The Inner Workings of Go Generics](https://img.shields.io/badge/YouTube%20%C2%B7%20Vilnius-cc0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/live/oJ86gojyZiU?t=2110) [![YouTube recording of The Inner Workings of Go Generics](https://img.shields.io/badge/YouTube%20%C2%B7%20FOSDEM-cc0000.svg?logo=youtube&logoColor=white)](https://ftp.fau.de/fosdem/2025/ud2120/fosdem-2025-5329-the-inner-workings-of-go-generics.av1.webm)
 
 ### [Cloud Native Security – From Development to Runtime](https://github.com/asankov/cloud-native-security/blob/main/cloud-native-security.pdf)
 
